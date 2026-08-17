@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX BUILD - Premier Construction & Infrastructure</title>
+    <!-- FontAwesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION HEADER -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand-logo">
+                <i class="fa-solid fa-helmet-safety"></i> APEX<span>BUILD</span>
+            </a>
+
+            <!-- Desktop Links -->
+            <nav class="nav-menu">
+                <a href="#services">Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#estimator">Cost Estimator</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-gold">Get Free Quote</a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="menu-btn" class="mobile-toggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#services" class="mobile-link">Services</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#estimator" class="mobile-link">Cost Estimator</a>
+            <a href="#about" class="mobile-link">About Us</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="#contact" class="btn btn-gold mobile-btn">Get Free Quote</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1541888946425-d0fbb186a5b7?q=80&w=1920" alt="Heavy Construction Site">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="badge">
+                <i class="fa-solid fa-certificate"></i> ISO 9001:2026 Certified Construction Firm
+            </div>
+            <h1>Architecting <span class="highlight">Mega-Structures</span> & Mega Future</h1>
+            <p>Over 25 years of engineering dominance across commercial skyscrapers, industrial complexes, and modern infrastructure projects worldwide.</p>
+
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-gold">Explore Work <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#estimator" class="btn btn-outline">Calculate Budget</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVE STATS BAR -->
+    <section class="stats-bar">
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3>250+</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-item">
+                <h3>$1.2B</h3>
+                <p>Portfolio Value</p>
+            </div>
+            <div class="stat-item">
+                <h3>120+</h3>
+                <p>Heavy Machinery Units</p>
+            </div>
+            <div class="stat-item">
+                <h3>0</h3>
+                <p>Safety Incidents</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="section services-section">
+        <div class="section-container">
+            <div class="section-header">
+                <div>
+                    <span class="sub-heading">Our Expertise</span>
+                    <h2 class="section-title">Engineering Solutions</h2>
+                </div>
+                <p class="section-desc">We specialize in high-complexity projects utilizing cutting-edge civil engineering practices.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-city"></i>
+                    </div>
+                    <h3>Commercial High-Rises</h3>
+                    <p>Complete EPC services for corporate towers, retail centers, and multi-functional high-rise developments.</p>
+                    <a href="#contact" class="card-link">Inquire Now <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-industry"></i>
+                    </div>
+                    <h3>Industrial & Logistics</h3>
+                    <p>Building heavy manufacturing facilities, automated warehouses, and specialized processing plants.</p>
+                    <a href="#contact" class="card-link">Inquire Now <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-road"></i>
+                    </div>
+                    <h3>Civil Infrastructure</h3>
+                    <p>Highway development, bridges, tunneling, and large-scale public transportation infrastructure.</p>
+                    <a href="#contact" class="card-link">Inquire Now <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SHOWCASE -->
+    <section id="projects" class="section projects-section">
+        <div class="section-container">
+            <div class="text-center mb-12">
+                <span class="sub-heading">Flagship Works</span>
+                <h2 class="section-title">Selected Portfolio</h2>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="filter-bar" id="filter-btns">
+                <button data-filter="all" class="filter-btn active">All Projects</button>
+                <button data-filter="commercial" class="filter-btn">Commercial</button>
+                <button data-filter="industrial" class="filter-btn">Industrial</button>
+                <button data-filter="infrastructure" class="filter-btn">Infrastructure</button>
+            </div>
+
+            <!-- Project Cards Grid -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card commercial">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800" alt="Skyline Tower">
+                        <span class="badge-tag">Commercial</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Apex Zenith Tower</h3>
+                        <p>Metropolitan City • $180M Budget</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card industrial">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800" alt="Logistics Hub">
+                        <span class="badge-tag">Industrial</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Titan Mega Warehouse</h3>
+                        <p>Port District • 450,000 Sq Ft</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card infrastructure">
+                    <div class="project-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?q=80&w=800" alt="Bridge Infrastructure">
+                        <span class="badge-tag">Infrastructure</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Grand Suspension Bridge</h3>
+                        <p>State Transit Authority • 3.2 Km</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE COST ESTIMATOR -->
+    <section id="estimator" class="section estimator-section">
+        <div class="estimator-card">
+            <div class="estimator-header">
+                <span class="sub-heading">Instant Calculator</span>
+                <h2 class="section-title">Project Budget Estimator</h2>
+            </div>
+
+            <div class="estimator-grid">
+                <div class="estimator-form">
+                    <div class="form-group">
+                        <label for="est-type">Project Type</label>
+                        <select id="est-type" class="form-control">
+                            <option value="120">Commercial Building ($120/sq ft base)</option>
+                            <option value="90">Industrial Facility ($90/sq ft base)</option>
+                            <option value="150">Luxury Residential ($150/sq ft base)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="est-area">Built-Up Area (Sq. Ft)</label>
+                        <input type="number" id="est-area" value="10000" class="form-control">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="est-grade">Finish Grade</label>
+                        <select id="est-grade" class="form-control">
+                            <option value="1.0">Standard Engineering</option>
+                            <option value="1.3">Premium Grade (High-End Materials)</option>
+                            <option value="1.6">Luxury / Smart Tech Integrated</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Live Result Display -->
+                <div class="estimator-result-box">
+                    <div>
+                        <span class="result-label">Estimated Project Cost</span>
+                        <div id="est-result" class="result-value">$1,200,000</div>
+                        <p class="disclaimer">*Note: This is an automated preliminary estimate. Final quotes depend on soil tests, architectural blueprints, and site accessibility.</p>
+                    </div>
+
+                    <a href="#contact" class="btn btn-gold btn-full">Request Full RFP</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM SECTION -->
+    <section id="contact" class="section contact-section">
+        <div class="section-container contact-grid">
+            <div class="contact-info">
+                <span class="sub-heading">Get In Touch</span>
+                <h2 class="section-title">Start Your Heavy Project</h2>
+                <p class="section-desc">Have an upcoming commercial development or infrastructure RFP? Send us details to consult with our principal engineers.</p>
+
+                <div class="contact-details">
+                    <div class="detail-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Apex Tower, HQ Avenue, Construction Zone</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+1 (800) 555-APEX-BUILD</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>rfp@apexbuild-example.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <form id="contact-form" class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" required class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label>Corporate Email</label>
+                        <input type="email" required class="form-control">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Project Scope / Message</label>
+                    <textarea rows="4" required class="form-control"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-gold btn-full">
+                    Submit Project Inquiry
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>© 2026 APEX BUILD Construction Infrastructure Ltd. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Safety Standards</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
